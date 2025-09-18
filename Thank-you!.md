@@ -1,0 +1,1 @@
+I have no idea who you are "N939sc-dev", but I am eternally in your debt for having this up. Trying to bust the Alcatel A571VL wide open, and without being able to build loadable kernel modules I'd be screwed.
